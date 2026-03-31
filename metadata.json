@@ -1,0 +1,7 @@
+{
+  "name": "Choudhary Estate",
+  "description": "A premium, trust-driven real estate consultancy platform for the Palghar region, focusing on verified, RERA-approved 1BHK, 2BHK, and 3BHK homes.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
